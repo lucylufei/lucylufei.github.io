@@ -32,6 +32,51 @@
         integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
     </script>
     <script src="index.js"></script>
+
+    <style>
+        .project-container {
+            /* background-color: #fff5f9;  */
+            overflow-x: scroll; 
+            border-radius: 20px; 
+            padding: 50px; 
+            white-space: nowrap; 
+            display: flex; 
+            flex-direction: row; 
+            justify-content: flex-start; 
+            align-items: top;
+        }
+        .project-tile {
+            margin-right: 20px;
+            width: 400px;
+            overflow-x: wrap;
+            background-color: white;
+            border-radius: 10px;
+            /* padding: 10px; */
+            /* Center */
+            display: block;
+            text-align: left;
+            /* Wrap text */
+            white-space: normal;
+            box-shadow: 0px 20px 40px rgba(128,128,128,0.5);
+        }
+        .project-tile p {
+            padding-left: 15px;
+            font-size: 16px;
+        }
+        .project-tile h6 {
+            padding-top: 10px;
+            padding-left: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .project-tile a:hover h6 {
+            text-decoration: underline;
+        }
+        .project-tile img {
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+    </style>
 </head>
 
 <body>
@@ -45,119 +90,231 @@
                 href="https://www.ubc.ca">University of British
                 Columbia (UBC)</a>, advised by <a class="text-link" target="_blank" href="https://www.ece.ubc.ca/~aamodt/">Professor Tor
                 Aamodt</a>.
-            My research is focused on computer architecture, specifically with GPU architecture for ray tracing and neural rendering applications.
+            My research is focused on computer architecture, specifically with GPU architecture for ray tracing, neural rendering, and robotics applications.
         </p>
         <br>
         <p>
             More about me:
         </p>
         <p>
-            <a class="text-link" href="resume.html">Resume/CV</a> &nbsp; <a class="text-link" href="project.html">Projects</a> &nbsp; <a class="text-link" href="menu.html">Life</a> &nbsp; <a class="text-link" href="lululetter/index.html">Hobbies</a>
+            <a class="text-link" href="resume.html">Resume/CV</a> &nbsp; <a class="text-link" href="menu.html">Life</a> &nbsp; <a class="text-link" href="lululetter/index.html">Hobbies</a>
         </p>
         </br>
-        <div class="bd-example">
-            <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <a href="https://ubc-aamodt-group.github.io/reframe-layer-caching/">
-                            <img src="./images/icml.jpg" class="carousel-image" alt="...">
-                            <div class="carousel-caption">
-                                <div class="carousel-caption-text">
-                                    <h5>ReFrame</h5>
-                                    <div class="d-none d-md-block">
-                                        <p>Layer caching for accelerated neural inferences in real-time rendering; published in ICML 2025.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="carousel-item">
-                        <a href="./projects/micro2024.html">
-                            <img src="./images/tree-traversal.jpg" class="carousel-image" alt="...">
-                            <div class="carousel-caption">
-                                <div class="carousel-caption-text">
-                                    <h5>Tree Traversal Accelerator</h5>
-                                    <div class="d-none d-md-block">
-                                        <p>Extending the Ray Tracing Core for general tree traversal applications; published in MICRO 2024.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="carousel-item">
-                        <a href="./projects/iiswc2023.html" target="_blank">
-                            <img src="./images/lumibench-project.jpeg" class="carousel-image" alt="...">
-                            <div class="carousel-caption">
-                                <div class="carousel-caption-text">
-                                    <h5>LumiBench</h5>
-                                    <div class="d-none d-md-block">
-                                        <p>A benchmark suite for ray tracing hardware research; published in IISWC 2023.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="carousel-item">
-                        <a href="./krypton/krypton.html" target="_blank">
-                            <img src="./images/krypton.JPG" class="carousel-image" alt="...">
-                            <div class="carousel-caption">
-                                <div class="carousel-caption-text">
-                                    <h5>Krypton</h5>
-                                    <div class="d-none d-md-block">
-                                        <p>A risk assessment tool developed for BC Hydro to evaluate
-                                            the potential dangers of high voltage transmission lines.</p>
 
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="carousel-item">
-                        <a href="./project.html">
-                            <img src="./images/rover.JPG" class="carousel-image" alt="...">
-                            <div class="carousel-caption">
-                                <div class="carousel-caption-text">
-                                    <h5>More Projects</h5>
-                                    <div class=" d-none d-md-block">
-                                        <p>A collection of all my past UBC projects.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="carousel-item">
-                        <a href="http://instagram.com/lululetter" target="_blank">
-                            <img src="./images/IMG_0805.JPG" class="carousel-image" alt="...">
-                            <div class="carousel-caption">
-                                <div class="carousel-caption-text">
-                                    <h5>Hobbies</h5>
-                                    <div class=" d-none d-md-block">
-                                        <p>My calligraphy portfolio.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <a class="carousel-control-prev" href="#carouselExampleCaptions" role="button" data-slide="prev">
-                    <span><i class="fa fa-arrow-left"></i></span>
-                </a>
-                <a class="carousel-control-next" href="#carouselExampleCaptions" role="button" data-slide="next">
-                    <span><i class="fa fa-arrow-right"></i></span>
-                </a>
-            </div>
+    <div class="project-container">
+        <div class="project-tile">
+            <a href="https://ubc-aamodt-group.github.io/robogpu/" target="_blank">
+            <img src="./images/robogpu.jpg" height="200px" alt="...">
+            <h6>RoboGPU</h6>
+            <p>Specialized GPU architecture for robotics applications; published in MICRO 2026.</p>
+            </a>
         </div>
+        <div class="project-tile">
+            <a href="https://ubc-aamodt-group.github.io/reframe-layer-caching/" target="_blank">
+            <img src="./images/icml.jpg" height="200px" alt="...">
+            <h6>ReFrame</h6>
+            <p>Layer caching for accelerated neural inferences in real-time rendering; published in ICML 2025.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./projects/micro2024.html" target="_blank">
+            <img src="./images/tree-traversal.jpg" height="200px" alt="...">
+            <h6>Tree Traversal Accelerator</h6>
+            <p>Extending the Ray Tracing Core for general tree traversal applications; published in MICRO 2024.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./projects/iiswc2023.html" target="_blank">
+            <img src="./images/lumibench-project.jpeg" height="200px" alt="...">
+            <h6>LumiBench</h6>
+            <p>Benchmarking framework for neural rendering; published in IISWC 2023.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="https://github.com/ubc-aamodt-group/vulkan-sim" target="_blank">
+            <img src="./images/MICRO22.png" height="200px" alt="...">
+            <h6>Vulkan-Sim</h6>
+            <p>Architectural simulation of hardware-accelerated GPU ray tracing; published in MICRO 2022.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./projects/micro2021.html" target="_blank">
+            <img src="./images/MICRO.JPG" height="200px" alt="...">
+            <h6>Ray Intersection Predictor</h6>
+            <p>Speculatively elide redundant operations during ray traversal in ambient occlusion workloads; published in MICRO 2021.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./projects/hoodhunter.html" target="_blank">
+            <img src="./images/teaser-hood-hunter.PNG" height="200px" alt="...">
+            <h6>Hood Hunter</h6>
+            <p>An explorer visualization tool to support prospective home buyers in selecting neighbourhoods; built in 2021.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="https://people.ece.ubc.ca/aamodt/papers/evans.isca2020.pdf" target="_blank">
+            <img src="./images/ISCA.JPG" height="200px" alt="...">
+            <h6>JPEG-ACT</h6>
+            <p>Improve training performance using JPEG compresion for activations in convolutional neural networks; published in ISCA 2020.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./krypton/krypton.html" target="_blank">
+            <img src="./images/krypton.JPG" height="200px" alt="...">
+            <h6>Krypton</h6>
+            <p>A risk assessment tool developed for BC Hydro to evaluate the potential dangers of high voltage transmission lines; built in 2020.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./projects/telenotes.html" target="_blank">
+            <img src="./images/telenotes1.png" height="200px" alt="...">
+            <h6>Telenotes</h6>
+            <p>A Google Chrome extension for adding notes to videos at specific timestamps; built in 2020.</p>
+            </a>
+        </div>
+        <div class="project-tile">
+            <a href="./projects/magnetic-rover.html" target="_blank">
+            <img src="./images/rover.JPG" height="200px" alt="...">
+            <h6>Rover</h6>
+            <p>A rover built to track a preprogrammed wire generating a magnetic field detected by inductors; built in 2019.</p>
+            </a>
+        </div>
+
+    </div>
+
     </div>
 
     <br>
     <br>
     <br>
+
+    <script>
+        window.addEventListener("load", function () {
+            const projectContainer = document.querySelector(".project-container");
+            if (!projectContainer) return;
+
+            const originalTiles = Array.from(projectContainer.children);
+            if (originalTiles.length === 0) return;
+
+            // Duplicate once so the scroll can wrap seamlessly.
+            originalTiles.forEach(function (tile) {
+                projectContainer.appendChild(tile.cloneNode(true));
+            });
+
+            const pixelsPerSecond = 40;
+            const resumeDelayMs = 10000;
+            const touchThresholdPx = 8;
+            let lastTime = null;
+            let position = 0;
+            let loopPoint = projectContainer.scrollWidth / 2;
+            let autoScrollEnabled = true;
+            let animationId = null;
+            let resumeTimerId = null;
+            let touchStartX = 0;
+            let touchStartY = 0;
+
+            function updateLoopPoint() {
+                loopPoint = projectContainer.scrollWidth / 2;
+            }
+
+            function animateScroll(timestamp) {
+                if (!autoScrollEnabled) return;
+
+                if (lastTime === null) {
+                    lastTime = timestamp;
+                }
+
+                const deltaSeconds = (timestamp - lastTime) / 1000;
+                lastTime = timestamp;
+
+                position += pixelsPerSecond * deltaSeconds;
+
+                while (position >= loopPoint && loopPoint > 0) {
+                    position -= loopPoint;
+                }
+
+                projectContainer.scrollLeft = Math.round(position);
+                animationId = window.requestAnimationFrame(animateScroll);
+            }
+
+            function stopAutoScroll() {
+                if (!autoScrollEnabled) return;
+                autoScrollEnabled = false;
+                if (animationId !== null) {
+                    window.cancelAnimationFrame(animationId);
+                    animationId = null;
+                }
+            }
+
+            function resumeAutoScroll() {
+                if (autoScrollEnabled) return;
+                position = projectContainer.scrollLeft;
+                lastTime = null;
+                autoScrollEnabled = true;
+                animationId = window.requestAnimationFrame(animateScroll);
+            }
+
+            function scheduleResume() {
+                if (resumeTimerId !== null) {
+                    window.clearTimeout(resumeTimerId);
+                }
+                resumeTimerId = window.setTimeout(function () {
+                    resumeTimerId = null;
+                    resumeAutoScroll();
+                }, resumeDelayMs);
+            }
+
+            function handleUserOverride() {
+                stopAutoScroll();
+                scheduleResume();
+            }
+
+            function stopOnHorizontalKeys(event) {
+                const horizontalKeys = ["ArrowLeft", "ArrowRight"];
+                if (horizontalKeys.includes(event.key)) {
+                    handleUserOverride();
+                }
+            }
+
+            function stopOnHorizontalWheel(event) {
+                if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
+                    handleUserOverride();
+                }
+            }
+
+            function onTouchStart(event) {
+                if (!event.touches || event.touches.length === 0) return;
+                touchStartX = event.touches[0].clientX;
+                touchStartY = event.touches[0].clientY;
+            }
+
+            function stopOnHorizontalTouch(event) {
+                if (!event.touches || event.touches.length === 0) return;
+
+                const deltaX = event.touches[0].clientX - touchStartX;
+                const deltaY = event.touches[0].clientY - touchStartY;
+
+                if (Math.abs(deltaX) > Math.abs(deltaY) && Math.abs(deltaX) > touchThresholdPx) {
+                    handleUserOverride();
+                }
+            }
+
+            window.addEventListener("resize", updateLoopPoint);
+            projectContainer.addEventListener("wheel", stopOnHorizontalWheel, { passive: true });
+            projectContainer.addEventListener("touchstart", onTouchStart, { passive: true });
+            projectContainer.addEventListener("touchmove", stopOnHorizontalTouch, { passive: true });
+            projectContainer.addEventListener("keydown", stopOnHorizontalKeys);
+
+            // Make keyboard override possible when the container receives focus.
+            projectContainer.setAttribute("tabindex", "0");
+
+            animationId = window.requestAnimationFrame(animateScroll);
+        });
+    </script>
 </body>
 <!-- Footer -->
 <footer>
     <div id="page_content">
-        <a href="https://www.facebook.com/lululufei" target="_blank"> <i
-                class="fa fa-facebook-official w3-hover-opacity" style="font-size:24px;"></a></i>&nbsp;&nbsp;&nbsp;
         <a href="http://instagram.com/lululetter" target="_blank"> <i class="fa fa-instagram w3-hover-opacity"
                 style="font-size:24px;"></a></i>&nbsp;&nbsp;&nbsp;
         <a href="http://www.linkedin.com/in/lufei-liu-b8913b106" target="_blank"> <i

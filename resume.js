@@ -36,47 +36,11 @@ $(document).ready(function () {
     load_skills();
 
     $(".hidden").hide();
-    $(".cv").hide();
+    $(".resume").hide();
     $(".job-details").hide();
     $(".details").hide();
     $(".resume-extended").hide();
 
-
-    $("#switch").change(function () {
-        console.log(this);
-
-        if (this.checked == true) {
-            $("#title").hide();
-            $("#title").html("CV");
-
-            $("#title").animate({
-                opacity: "toggle"
-            }, "slow");
-
-            $(".cv").animate({
-                height: "toggle"
-            });
-            $(".resume").hide();
-        } else {
-            $("#title").hide();
-            $("#title").html("Resume");
-
-            $("#title").animate({
-                opacity: "toggle"
-            }, "slow");
-
-            $(".cv").hide();
-            $(".resume").animate({
-                height: "toggle"
-            });
-        }
-
-        if ($(window).innerWidth() <= 1050) {
-            $(".desktop-only").hide();
-        } else {
-            $(".mobile-only").hide();
-        }
-    });
 
     $(".job").click(function () {
         var job = this.id;
